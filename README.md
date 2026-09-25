@@ -4,8 +4,7 @@ A small Windows utility that keeps your machine looking "active" by clicking the
 mouse at a fixed interval for a set number of minutes, then beeps to let you know
 the time is up.
 
-Useful for keeping a status indicator green or stopping a screensaver / idle lock
-from kicking in while you're away from the keyboard.
+Useful for prevent a system to sleep while you're away from the keyboard.
 
 ## Requirements
 
